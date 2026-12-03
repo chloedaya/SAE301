@@ -1,5 +1,4 @@
 
-
 from flask import Flask, redirect
 import requests
 
