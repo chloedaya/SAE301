@@ -62,7 +62,7 @@ alerte_envoyee2 = False
 
 # Configuration des SMS Free
 FREE_USER = "ID"
-FREE_API_KEY = "KEY"
+FREE_API_KEY = "key"
 
 sms_envoye1 = False
 sms_envoye2 = False
